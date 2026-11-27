@@ -74,7 +74,9 @@ writes it again.
   state, rendering its baseline files, taking a release, triaging grafts, resolving news, and small file
   edits on a branch of its own (`hub/<job>`) for the user to merge. Each call names the project it works in;
   it changes a design only by a todo or a journal entry, meets each repo's own guards and conduct there, and
-  what it writes is marked as from a hub session.
+  what it writes is marked as from a hub session. Design and code work in a project it hands to a hub worker
+  (`hub_dispatch`): one project and one whole task each, in a worktree on a branch `hub/<job>-<id>`, followed
+  with `hub_workers`; housekeeping it does itself, or hands to a hub-job worker on a smaller model.
 - **tend and the baseline are projects too.** When tend lacks a feature or gets something wrong, file a
   graft with tend; never patch tend's code from another project's session, or work around it by
   hand-editing what it writes. If a workaround can't wait, keep it to the least that unblocks you, say so,
