@@ -2,8 +2,8 @@
 # built on autodyne (permissive licenses only require keeping each copyright and license text with
 # copies, binaries included). Regenerated automatically: see README "License".
 
-# the licenses whose notices it renders; which licenses a dependency may carry is judged against the
-# baseline's library combo, not here
+# the licenses whose notices it renders; which licenses a dependency may carry is set out at the top of
+# deny.toml, not here
 accepted = [
     "MPL-2.0",
     "MIT",

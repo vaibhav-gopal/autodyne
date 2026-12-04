@@ -1,9 +1,13 @@
 # cargo-deny policy: `cargo deny check advisories bans sources` (runs with the checks before each commit).
 #
-# Licenses are not checked here: autodyne is licensed under the vg-paradigms baseline's library combo
-# (licensing/combos.toml), and every shipping dependency's license is judged against what that
-# combo's options allow. This file keeps the rest:
-# security advisories, banned or duplicated crates, and where crates come from.
+# Licenses are not checked here. The project is offered under GPL-3.0-only with the Open Project
+# Exception, the Royalty-Free License or a commercial license (LICENSE.md), so every shipping dependency
+# must allow all three: permissive licenses (MIT, Apache-2.0, BSD, ISC, Zlib and the like) and MPL-2.0
+# are fine; GPL, LGPL and other whole-work copyleft (Rust links statically) block the two closed-source
+# options; AGPL, SSPL, BUSL and other network-copyleft or source-available licenses, and GPL-2.0-only,
+# block all three; CDDL and EPL-1.0 block the GPL option.
+# Vaibhav Gopal's own crates block nothing: he can license them under every option.
+# This file keeps the rest: security advisories, banned or duplicated crates, and where crates come from.
 
 [graph]
 # dev-dependencies (examples, tests, benchmarks) never ship in a product
