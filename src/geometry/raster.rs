@@ -1,8 +1,6 @@
 //! A software rasterizer's per-pixel work, sixteen pixels at a time: the signed distance to a
 //! rounded rectangle, antialiased coverage from it, and premultiplied blending into RGBA8 pixels,
 //! over the lanes of [`crate::simd::lanes`] with the instruction set chosen at run time.
-//!
-//! tend: Geometry and lanes / simd lanes
 
 use super::vector::Vec2;
 use crate::simd::lanes::F32s;

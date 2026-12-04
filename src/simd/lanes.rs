@@ -12,8 +12,6 @@
 //! same way, vectorizes more reliably than a loop over lane groups, whose straight-line body LLVM
 //! may leave scalar: `geometry::raster` measured 4.3x / 8.8x / 10.8x a plain loop (SSE2 / AVX2 /
 //! AVX-512) the first way, and under 3x the second.
-//!
-//! tend: Geometry and lanes / simd lanes
 
 use core::ops::{Add, Div, Mul, Neg, Sub};
 

@@ -252,7 +252,6 @@ cargo test -p autodyne --no-default-features --lib        # lean: units, simd an
 cargo clippy --workspace --all-targets --features autodyne/ndarray,autodyne/bytemuck,autodyne/flux,autodyne/jit,autodyne/gpu -- -D warnings
 RUSTDOCFLAGS="-D warnings" cargo doc --workspace --exclude xtask --no-deps --features autodyne/flux,autodyne/jit,autodyne/gpu
 cargo deny --workspace check advisories bans sources      # RustSec advisories, bans, sources (deny.toml)
-tend check                                                # the design, the baseline's rules, licenses
 ```
 
 Before a release, also the NEON paths on an aarch64 machine, and Miri over the unsafe views (nightly; its float
@@ -291,9 +290,9 @@ Every third-party dependency that ships is permissively licensed (MIT, Apache-2.
 `gpu` feature, under the file-level MPL-2.0, so none of them blocks any of the three licenses. Those licenses do
 require shipping each dependency's copyright and license text, which is automated:
 
-- **Policy:** `tend check` judges every shipping dependency's license against the three licenses (a GPL or LGPL one
-  would block the closed ones); [cargo-deny](deny.toml) fails on a known
-  vulnerability (RustSec) or an unexpected source. Both run with the checks before each commit.
+- **Policy:** every shipping dependency's license must allow all three licenses (a GPL or LGPL one would block the
+  closed ones); [cargo-deny](deny.toml) fails on a known vulnerability (RustSec) or an unexpected source, and runs
+  with the checks before each commit.
 - **Notices:** each plugin has a `THIRD-PARTY-LICENSES.html` generated from its own dependency graph by
   [cargo-about](about.toml) (`cargo xtask notices`), regenerated before building a plugin release, and
   `cargo xtask bundle` ships them next to and inside every bundle.

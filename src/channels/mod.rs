@@ -8,8 +8,6 @@
 //!
 //! Audio APIs usually deliver interleaved frames (L R L R ...); `AudioBuffer::copy_from_interleaved`
 //! and `copy_to_interleaved` convert without allocating.
-//!
-//! tend: Core / channels
 
 use crate::alloc_prelude::*;
 use crate::processor::Processor;

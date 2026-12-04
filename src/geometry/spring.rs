@@ -1,8 +1,6 @@
 //! Damped springs, many at once: the exact motion of `x'' = -ω² (x - target) - 2ζω x'` over any
 //! time step, for lanes kept as columns (structure of arrays), with a settle test that reports the
 //! lanes that came to rest.
-//!
-//! tend: Geometry and lanes / springs
 
 use crate::alloc_prelude::*;
 use crate::units::*;

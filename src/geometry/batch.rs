@@ -1,7 +1,5 @@
 //! Batched kernels: one tight loop over contiguous arrays, for work done over thousands of elements
 //! at a time (a UI's transform pass every frame).
-//!
-//! tend: Geometry and lanes / batched kernels
 
 use super::matrix::{Mat3, Mat4};
 use crate::units::*;

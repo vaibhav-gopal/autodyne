@@ -12,8 +12,6 @@
 //!
 //! Only memory the CPU can read is accepted (CPU, pinned / managed host memory); bool, float16 /
 //! bfloat16 and vector (lanes > 1) element types are rejected.
-//!
-//! tend: Core / dlpack
 
 use crate::alloc_prelude::*;
 use core::ffi::c_void;

@@ -2,8 +2,6 @@
 //! the sampler's interpolation kernel), complete elliptic integrals, and Jacobi elliptic functions
 //! and their inverses (elliptic filter design), the gamma and error functions, and the regularized
 //! incomplete beta function (the beta distribution's CDF, pYIN's threshold prior).
-//!
-//! tend: Numerics / special
 
 use crate::alloc_prelude::*;
 use crate::units::Complex;

@@ -300,8 +300,6 @@ impl<T: Float> Processor<T> for PitchShifter<T> {
 /// every quarter frame of output). Reads wrap inside the loop region, so frames that straddle its
 /// end hold the loop's start, and playback stays continuous across it. At a constant speed the
 /// output is exactly [`time_stretch`]'s. Allocates only when constructed.
-///
-/// tend: Signal processing / spectral / streaming time stretch
 #[derive(Debug, Clone)]
 pub struct TimeStretcher<T: Float> {
     vocoder: Vocoder<T>,

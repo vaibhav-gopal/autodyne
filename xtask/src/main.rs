@@ -8,8 +8,6 @@
 //! - `cargo xtask miri [test filters]`: the unsafe paths (strided views, runtime-typed arrays,
 //!   DLPack, interop) under Miri on nightly, with float maths made deterministic, since their tests
 //!   check that two routes give the same bits and Miri otherwise rounds each operation at random.
-//!
-//! tend: Plugins
 
 use std::fs;
 use std::path::{Path, PathBuf};

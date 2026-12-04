@@ -1,7 +1,5 @@
 //! Tweens: values moving from a start to an end over a duration along an easing curve, one at a
 //! time ([`Ease::apply`]) or many as columns ([`Tweens`]).
-//!
-//! tend: Geometry and lanes / batched kernels
 
 use crate::alloc_prelude::*;
 use crate::units::*;

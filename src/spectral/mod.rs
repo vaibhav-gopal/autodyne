@@ -3,8 +3,6 @@
 //! Lomb-Scargle), the analytic signal ([`hilbert`]), and the phase vocoder: [`PitchShifter`] and
 //! [`TimeStretcher`] (real time; the stretcher plays a sample buffer at a changeable speed, with a
 //! loop) and [`time_stretch`] (offline).
-//!
-//! tend: Signal processing / spectral
 
 mod analytic;
 mod estimate;

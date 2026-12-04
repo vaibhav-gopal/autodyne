@@ -1,7 +1,5 @@
 //! Pitch with a voicing probability: probabilistic YIN (pYIN; Mauch and Dixon, 2014) and a hidden
 //! Markov model over pitch and voicing, decoded as the audio streams.
-//!
-//! tend: Signal processing / analysis / voicing
 
 use crate::alloc_prelude::*;
 use crate::fft::RealFft;

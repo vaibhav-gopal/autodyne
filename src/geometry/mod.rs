@@ -25,8 +25,6 @@
 //! let i = (m * m.inverse()).to_cols_array();
 //! assert!(i.iter().zip(Mat4::<f32>::identity().to_cols_array()).all(|(a, b)| (a - b).abs() < 1e-5));
 //! ```
-//!
-//! tend: Geometry and lanes
 
 mod batch;
 mod matrix;

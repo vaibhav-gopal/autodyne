@@ -1,5 +1,5 @@
 # Weekly dependency updates. Each update is a pull request, checked locally before it's merged (README,
-# Tests and benchmarks: cargo-deny's advisories and tend check's licenses among the checks); after a merge,
+# Tests and benchmarks: cargo-deny's advisories among the checks); after a merge,
 # `cargo xtask notices` refreshes the plugins' third-party notices.
 version: 2
 updates:

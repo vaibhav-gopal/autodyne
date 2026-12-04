@@ -16,8 +16,6 @@
 //!
 //! [`lanes`] has the lane types (`F32x4`, `F32x8`, `F32x16`) kernels are written over, and
 //! [`Level`] the instruction sets they're compiled for.
-//!
-//! tend: Core / simd
 
 pub mod lanes;
 

@@ -6,8 +6,6 @@
 //! [`yule_walker`], [`burg`]).
 //!
 //! Inputs are views with any strides; computation is in f64.
-//!
-//! tend: Numerics / stats
 
 use crate::alloc_prelude::*;
 use thiserror::Error;
